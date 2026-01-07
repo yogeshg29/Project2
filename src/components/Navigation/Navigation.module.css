@@ -1,0 +1,19 @@
+.navigation {
+    display: flex;
+    padding: 0 8px;
+    height: 72px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.logo img {
+  height: 40px;
+}
+
+.navigation ul{
+    display: flex;
+    gap: 24px;
+    font-weight: 500;
+    list-style: none;
+
+}
